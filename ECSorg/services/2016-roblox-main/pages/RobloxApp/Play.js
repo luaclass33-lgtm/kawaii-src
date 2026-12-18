@@ -50,7 +50,7 @@ const Play = () => {
       }
 
       for (let attempt = 0; attempt < 90 && !cancelled; attempt += 1) {
-        setMessage(attempt === 0 ? "Hey! We're starting the gameserver, so please wait patiently" : "Waiting for the game server...");
+        setMessage(attempt === 0 ? "Starting game server..." : "Waiting for the game server...");
         const launcherResponse = await fetch(
           `/placelauncher.ashx?ticket=${encodeURIComponent(ticket)}`,
           { credentials: "same-origin", cache: "no-store" }
